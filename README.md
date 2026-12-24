@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Sw4pn3" width="100%" />
+<img src="assets/header.svg" alt="Sw4pn3" width="100%" />
+
+<img src="assets/typing.svg" alt="Cyber Threat Intelligence and CTI Research, Web App Security and Bug Bounty, OSINT Automation and Dark Web Monitoring, Open Source Tool Developer, CTF Player" />
 
 <br/>
 
