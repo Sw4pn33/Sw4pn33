@@ -89,7 +89,6 @@ Security researcher and tool developer focused on **Cyber Threat Intelligence**,
 | Project | Stack | Description |
 |---------|-------|-------------|
 | [**Easy-Hunt**](https://github.com/Sw4pn33/Easy-Hunt) | `Node.js` `Puppeteer` `Express` | Smart bug bounty recon tool — 300+ Google dorks, contact extraction, bulk outreach |
-| [**TRAP Intel**](https://github.com/Sw4pn33/pixel-perfect-copy) | `React` `TypeScript` `ReactFlow` | Threat Recon & Attribution Platform — dark web recon, attribution graphs, threat actor tracking |
 
 </div>
 
@@ -97,7 +96,7 @@ Security researcher and tool developer focused on **Cyber Threat Intelligence**,
 
 ### `> activity --graph`
 
-[![activity](https://github-readme-activity-graph.vercel.app/graph?username=sw4pn33&bg_color=0d1117&color=4A6080&line=00D9FF&point=D8E4F0&area=true&area_color=00D9FF&hide_border=true&radius=6)](https://github.com/sw4pn33)
+[![activity](https://raw.githubusercontent.com/Sw4pn33/Sw4pn33/main/metrics.activity.svg)](https://github.com/sw4pn33)
 
 ---
 
