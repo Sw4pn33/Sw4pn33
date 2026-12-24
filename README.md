@@ -1,6 +1,6 @@
 <div align="center">
 
-[![typing](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=620&lines=%3E+whoami+%E2%86%92+Sw4pn33;Threat+Intel+%26+CTI+Researcher;Web+App+Security+%26+OSINT;Bug+Bounty+%7C+Open+Source+Builder;Building+things+that+matter)](https://git.io/typing-svg)
+<img src="assets/banner.svg" alt="Sw4pn3" width="100%" />
 
 <br/>
 
